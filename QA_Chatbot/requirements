@@ -1,0 +1,7 @@
+dotenv
+psycopg
+groq
+streamlit
+transformers
+torch
+tiktoken
