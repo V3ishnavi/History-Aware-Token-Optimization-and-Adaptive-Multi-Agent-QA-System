@@ -24,41 +24,6 @@ Proposed Modules :-
    Uses execution feedback to measure actual quality gain and update agent-routing weights.
 
 Project Strucutre
-project/
-├── app.py
-├── requirements.txt
-├── .env.example
-├── README.md
-├── src/
-│   ├── LLM.py
-│   ├── Database.py
-│   ├── token_allocation/
-│   ├── temporal_memory/
-│   ├── agent_activation/
-│   └── orchestration/
-├── data/
-├── models/
-├── tests/
-└── assets/
-    └── screenshots/
-
-project/
-├── app.py
-├── requirements.txt
-├── .env.example
-├── README.md
-├── src/
-│   ├── LLM.py
-│   ├── Database.py
-│   ├── token_allocation/
-│   ├── temporal_memory/
-│   ├── agent_activation/
-│   └── orchestration/
-├── data/
-├── models/
-├── tests/
-└── assets/
-    └── screenshots/
 
 Installation and Execution
 1) Clone the repository
